@@ -1,5 +1,7 @@
 # MCP Server Honeypot & Auth-Guard Middleware
 
+[![CI](https://github.com/nazaa-arch/mcp-honeypot-auth-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/mcp-honeypot-auth-guard/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Middleware keamanan untuk Model Context Protocol (MCP) JSON-RPC berbasis **Python (stdlib-only)** dan dashboard telemetri intrusi berbasis **TypeScript / Next.js 15**.
 
 ## Fitur Utama / Key Features
